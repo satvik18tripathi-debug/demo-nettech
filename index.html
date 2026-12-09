@@ -1,0 +1,1825 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nettech — 20+ Years of Excellence in IT Training</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#591D28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#75333E',
+        'light-on-tertiary-container': '#F79EAA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF4',
+        'light-on-background': '#191C19',
+        'light-surface': '#F8FAF4',
+        'light-surface-dim': '#D8DBD5',
+        'light-surface-bright': '#F8FAF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4EE',
+        'light-surface-container': '#ECEFE9',
+        'light-surface-container-high': '#E7E9E3',
+        'light-surface-container-highest': '#E1E3DD',
+        'light-on-surface': '#191C19',
+        'light-surface-variant': '#DCE5DA',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+        'light-inverse-surface': '#2E312D',
+        'light-inverse-on-surface': '#EFF2EB',
+        'light-inverse-primary': '#96D5A3',
+        'dark-primary': '#96D5A3',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#14532D',
+        'dark-on-primary-container': '#87C695',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#571C27',
+        'dark-tertiary-container': '#75333E',
+        'dark-on-tertiary-container': '#F79EAA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E1E3DD',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A36',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#191C19',
+        'dark-surface-container': '#1D201D',
+        'dark-surface-container-high': '#272B27',
+        'dark-surface-container-highest': '#323632',
+        'dark-on-surface': '#E1E3DD',
+        'dark-surface-variant': '#404941',
+        'dark-on-surface-variant': '#C0C9BE',
+        'dark-outline': '#8A9389',
+        'dark-outline-variant': '#404941',
+        'dark-inverse-surface': '#E1E3DD',
+        'dark-inverse-on-surface': '#2E312D',
+        'dark-inverse-primary': '#2E6A41',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+        'slide-transition': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'slide-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'slide-transition': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal-item {
+        opacity: 0;
+        transform: translateY(22px);
+        transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1), transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .js .reveal-item.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .reveal-stagger > :nth-child(2) { transition-delay: 80ms; }
+      .reveal-stagger > :nth-child(3) { transition-delay: 160ms; }
+      .reveal-stagger > :nth-child(4) { transition-delay: 240ms; }
+      .reveal-stagger > :nth-child(5) { transition-delay: 320ms; }
+      .reveal-stagger > :nth-child(6) { transition-delay: 400ms; }
+      .site-header-shell {
+        transition: background-color 250ms ease, box-shadow 250ms ease, border-color 250ms ease, transform 250ms ease;
+      }
+      .site-header.is-scrolled .site-header-shell {
+        border-color: rgb(192 201 190 / 75%);
+        box-shadow: 0 12px 35px rgb(17 24 39 / 10%);
+      }
+      .hero-slide:not(.hidden) > div:first-child {
+        animation: heroContentIn 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+      .hero-slide:not(.hidden) > div:last-child {
+        animation: heroImageIn 800ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+      .journey-step:hover .journey-step-icon {
+        transform: translateY(-4px) rotate(-5deg);
+      }
+      .journey-step-icon {
+        transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .hero-slide {
+        transition: opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .hero-slide:not(.hidden) img {
+        animation: floatSlow 6s ease-in-out infinite;
+      }
+      .course-card {
+        transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease;
+      }
+      .course-card:hover .material-symbols-outlined {
+        transform: scale(1.12) rotate(-4deg);
+        transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .animate-spin-slow {
+        animation: spinSlow 8s linear infinite;
+      }
+      .faq-item[open] > div {
+        animation: fadeSlideDown 280ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+    }
+
+    @keyframes heroContentIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes heroImageIn {
+      from { opacity: 0; transform: translateX(18px) scale(0.98); }
+      to { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes fadeSlideDown {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes progressFill {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    .slide-progress-active {
+      transform-origin: left center;
+      animation: progressFill 6000ms linear forwards;
+    }
+    #scroll-progress {
+      transform: scaleX(0);
+      transform-origin: left center;
+    }
+    main section[id] { scroll-margin-top: 7rem; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal-item { opacity: 1; transform: none; }
+    }
+    #site-header{
+            background-color: rgb(242 244 238 / var(--tw-bg-opacity, 1));
+    }
+
+    /* Live Side-Settings 6-Color Theme Overrides */
+    html[data-theme="cobalt"] { --nt-primary: #0B4F8C; --nt-primary-container: #083B69; --nt-tint: #E0F2FE; --nt-secondary: #0D9488; --nt-surface: #F5F9FC; }
+    html[data-theme="indigo"] { --nt-primary: #3730A3; --nt-primary-container: #312E81; --nt-tint: #EEF2FF; --nt-secondary: #E11D48; --nt-surface: #F7F7FC; }
+    html[data-theme="crimson"] { --nt-primary: #991B1B; --nt-primary-container: #7F1D1D; --nt-tint: #FEE2E2; --nt-secondary: #B45309; --nt-surface: #FCF7F7; }
+    html[data-theme="teal"] { --nt-primary: #115E59; --nt-primary-container: #134E4A; --nt-tint: #CCFBF1; --nt-secondary: #0369A1; --nt-surface: #F4FAF9; }
+    html[data-theme="obsidian"] { --nt-primary: #1E293B; --nt-primary-container: #0F172A; --nt-tint: #E2E8F0; --nt-secondary: #D97706; --nt-surface: #F8FAFC; }
+
+    html[data-theme]:not([data-theme="forest"]) body,
+    html[data-theme]:not([data-theme="forest"]) .bg-light-surface { background-color: var(--nt-surface) !important; }
+    html[data-theme]:not([data-theme="forest"]) .bg-light-primary { background-color: var(--nt-primary) !important; }
+    html[data-theme]:not([data-theme="forest"]) .hover\:bg-light-primary-container:hover,
+    html[data-theme]:not([data-theme="forest"]) .bg-light-primary-container { background-color: var(--nt-primary-container) !important; }
+    html[data-theme]:not([data-theme="forest"]) .text-light-primary { color: var(--nt-primary) !important; }
+    html[data-theme]:not([data-theme="forest"]) .border-light-primary,
+    html[data-theme]:not([data-theme="forest"]) .open\:border-light-primary[open] { border-color: var(--nt-primary) !important; }
+    html[data-theme]:not([data-theme="forest"]) .bg-light-surface-variant { background-color: var(--nt-tint) !important; }
+    html[data-theme]:not([data-theme="forest"]) .text-light-secondary { color: var(--nt-secondary) !important; }
+    html[data-theme]:not([data-theme="forest"]) .peer:checked ~ .peer-checked\:bg-light-primary { background-color: var(--nt-primary) !important; border-color: var(--nt-primary) !important; }
+    html[data-theme]:not([data-theme="forest"]) .group[open] .group-open\:bg-light-primary { background-color: var(--nt-primary) !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div id="scroll-progress" aria-hidden="true" class="fixed top-0 left-0 z-[60] h-1 w-full bg-light-primary shadow-sm"></div>
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Floating Glassmorphic Sticky Header -->
+    <header id="site-header" class="site-header sticky top-0 z-50 px-page-margin pt-gutter-sm">
+      <div class="site-header-shell max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 lg:h-20 rounded-xl bg-light-surface-container-low backdrop-blur-md border border-light-outline-variant shadow-sm flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm shrink-0">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hub</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Nettech</span>
+            <span class="font-label text-label-md text-light-secondary hidden sm:block" data-design-text-token="label-md">20+ Years Excellence</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xs">
+          <a href="#home" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low/80 font-label text-label-lg text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="px-gutter-md py-2 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low/80 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About Us</span>
+          </a>
+
+          <!-- Courses Dropdown -->
+          <div class="relative group">
+            <a href="#courses" class="inline-flex items-center gap-1 px-gutter-md py-2 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low/80 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Courses</span>
+              <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:rotate-180" aria-hidden="true">expand_more</span>
+            </a>
+            <div class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-surface-enter ease-surface-enter absolute left-0 top-full pt-gutter-xs w-80">
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest/90 backdrop-blur-lg border border-light-outline-variant shadow-lg grid grid-cols-1 gap-gutter-xs">
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">F5 BIG-IP (LTM · DNS · AWAF)</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Palo Alto Firewall</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Check Point CCSA R81.20</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Fortinet FortiGate (NSE4)</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Cisco CCNA · CCNP · CCIE</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">AWS &amp; Azure Cloud</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="#courses" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Enterprise IT Infrastructure</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Explore More Dropdown -->
+          <div class="relative group">
+            <a href="#reviews" class="inline-flex items-center gap-1 px-gutter-md py-2 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low/80 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore More</span>
+              <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:rotate-180" aria-hidden="true">expand_more</span>
+            </a>
+            <div class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-surface-enter ease-surface-enter absolute left-0 top-full pt-gutter-xs w-48">
+              <div class="p-gutter-sm rounded-lg bg-light-surface-container-lowest/90 backdrop-blur-lg border border-light-outline-variant shadow-lg flex flex-col gap-gutter-xs">
+                <a href="#reviews" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg text-light-on-surface">
+                  <span data-design-text-token="label-lg">Reviews</span>
+                </a>
+                <a href="#learning-journey" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg text-light-on-surface">
+                  <span data-design-text-token="label-lg">Learning Journey</span>
+                </a>
+                <a href="#career-pathways" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg text-light-on-surface">
+                  <span data-design-text-token="label-lg">Career Pathways</span>
+                </a>
+                <a href="#institute" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg text-light-on-surface">
+                  <span data-design-text-token="label-lg">Gallery</span>
+                </a>
+                <a href="#contact" class="px-gutter-sm py-2 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg text-light-on-surface">
+                  <span data-design-text-token="label-lg">Career</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="px-gutter-md py-2 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low/80 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact Us</span>
+          </a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#contact" aria-label="Book a free demo" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+            <span class="hidden sm:inline" data-design-text-token="label-lg">Book Free Demo</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-navigation" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-navigation" aria-label="Mobile navigation" class="hidden lg:hidden max-w-7xl mx-auto mt-2 p-gutter-md rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-lg border border-light-outline-variant shadow-lg">
+        <div class="grid grid-cols-2 gap-2">
+          <a href="#home" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-primary bg-light-surface-container-low">Home</a>
+          <a href="#about" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">About Us</a>
+          <a href="#courses" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Courses</a>
+          <a href="#learning-journey" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Learning Journey</a>
+          <a href="#career-pathways" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Career Pathways</a>
+          <a href="#reviews" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Reviews</a>
+          <a href="#faqs" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">FAQs</a>
+          <a href="#contact" class="rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Section 1: 5-Slide Interactive Hero Carousel -->
+      <section id="home" class="relative overflow-hidden bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl lg:py-section">
+          <div class="relative rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+
+            <!-- Slides Container -->
+            <div id="hero-slides" class="relative min-h-[540px] lg:min-h-[520px]">
+
+              <!-- Slide 1 -->
+              <div class="hero-slide grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl p-gutter-lg lg:p-12" data-slide="0">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary w-fit">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Welcome to Nettech · 20+ Years of Excellence in IT Training</span>
+                  </div>
+                  <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                    A Passion to See You at the Top!
+                  </h1>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                    Building skilled IT professionals through expert-led training, real-world knowledge, and industry-focused learning across Online &amp; Classroom Training.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                    <a href="#courses" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                      <span data-design-text-token="label-lg">Explore Our Programs</span>
+                    </a>
+                    <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                      <span data-design-text-token="label-lg">Request Career Callback</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-5 relative">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUy89qSjvMl2ByoJMxUYO1aCt3_QeGUNeqs-osr3uYV3u1KzHxCamM2hdRNBFLXC5_Osqk534SM7uEAVJBrqPrv27rLO50jAtFAuBKXyBkuLh30eE8vz0kZ72TsTrRbJUNm9E0BZqVTjw9LgU3-deVR-SdlNByskNxBsB3WkxXBoIzQHkMLYu-5KXkjk_6A4fCMk0LIzi_h8G4DxFCRbAxJK2U6hJFybcnWTVjAirFm4qRIOj7OTL29OY" alt="Nettech students and instructor collaborating in a modern IT networking lab" class="w-full h-72 lg:h-96 object-cover rounded-lg border border-light-outline-variant">
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="hero-slide hidden opacity-0 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl p-gutter-lg lg:p-12" data-slide="1">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary w-fit">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">lan</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Enterprise Networking &amp; Cloud</span>
+                  </div>
+                  <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                    Become an Infrastructure Expert
+                  </h2>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                    Master enterprise Networking, Routing, Switching, and Cloud infrastructure with live hands-on lab topologies.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Cisco CCNA · CCNP · CCIE</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Cisco &amp; Fortinet SD-WAN</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Azure &amp; AWS Cloud</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                    <a href="#courses" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:bg-light-primary-container hover:-translate-y-0.5">
+                      <span data-design-text-token="label-lg">View Infrastructure Tracks</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBbscfwLTtXEb8pKYtJrCPDSknSRmzyf01jpv8kMVB320QaPNfzdxrNaUFxGznGTCWkmUzAbBUepfFfoPJAThg--oveOUtQW06CiE0WB5ZEEUMBGUyCnxL_1FiIIPJ5Wmrdx5AYA5qgZksUBP5ywLuiu-D2GmNRtgCFTmIVWxM2DjZljGYxQLY8oCh_Ii3eHze4mqCEuRDkvzhTTPuHkLUfIIo70-ujeOHAJFI5AlfJt4RcCUvOHDVZFD8Mc4" alt="Enterprise cloud server infrastructure and networking rack" class="w-full h-72 lg:h-96 object-cover rounded-lg border border-light-outline-variant">
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="hero-slide hidden opacity-0 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl p-gutter-lg lg:p-12" data-slide="2">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary w-fit">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield_lock</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Next-Gen Firewall Mastery</span>
+                  </div>
+                  <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                    Master Enterprise Network Security
+                  </h2>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                    Secure Networks. Protect Businesses. Gain expertise in next-generation firewall technologies and enterprise security solutions.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Palo Alto Networks</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Fortinet FortiGate</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Check Point</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                    <a href="#courses" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:bg-light-primary-container hover:-translate-y-0.5">
+                      <span data-design-text-token="label-lg">Explore Security Courses</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuN3xbHyWfLMAB5ly30xxy26fT2qKVRAMkCiiGkAmfO-XAxrReH_PfRsVmFN38MRKXzHT-w3BujfBnhVyaLN5yaZlQ5ffLtIYGn2o6sk0WNk23FIc2cCwUXI3Ghw7ZXCzw2Quy4S5YgnTWJa3Cdm0EFI3ZqxgMj4FmO2gYmeee6fRM9sDOx5TYJXRmONtB_wOMlrsYAk_34nwXBLvVqJP5Em5PpaUIC_W19Rqw3Qk0a6w_5lqd8Q" alt="Cybersecurity operations specialist monitoring enterprise firewall policies" class="w-full h-72 lg:h-96 object-cover rounded-lg border border-light-outline-variant">
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="hero-slide hidden opacity-0 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl p-gutter-lg lg:p-12" data-slide="3">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary w-fit">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">security</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Cyber Defense &amp; Next-Gen SOC</span>
+                  </div>
+                  <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                    Advanced Cybersecurity &amp; AI Security Training
+                  </h2>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                    Build the skills to secure the digital world—from Ethical Hacking &amp; VAPT to SIEM, Next-Gen SOC, and AI in Cybersecurity.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Ethical Hacking · VAPT</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">SIEM · Next-Gen SOC</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">AI in Cybersecurity</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">Cyber Defense &amp; Data Protection</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                    <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:bg-light-primary-container hover:-translate-y-0.5">
+                      <span data-design-text-token="label-lg">Join Next SOC Batch</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuN3xbHyWfLMAB5ly30xxy26fT2qKVRAMkCiiGkAmfO-XAxrReH_PfRsVmFN38MRKXzHT-w3BujfBnhVyaLN5yaZlQ5ffLtIYGn2o6sk0WNk23FIc2cCwUXI3Ghw7ZXCzw2Quy4S5YgnTWJa3Cdm0EFI3ZqxgMj4FmO2gYmeee6fRM9sDOx5TYJXRmONtB_wOMlrsYAk_34nwXBLvVqJP5Em5PpaUIC_W19Rqw3Qk0a6w_5lqd8Q" alt="AI cybersecurity defense and SIEM monitoring station" class="w-full h-72 lg:h-96 object-cover rounded-lg border border-light-outline-variant">
+                </div>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="hero-slide hidden opacity-0 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl p-gutter-lg lg:p-12" data-slide="4">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary w-fit">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">neurology</span>
+                    <span class="font-label text-label-md" data-design-text-token="label-md">AI, ML &amp; Application Delivery</span>
+                  </div>
+                  <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                    Advanced AI, Machine Learning &amp; F5 Technologies
+                  </h2>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                    Gain practical expertise in Artificial Intelligence, Machine Learning, and enterprise application delivery technologies through industry-focused training.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">AI · ML · Deep Learning</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">AI in Networking &amp; Security</span>
+                    <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant" data-design-text-token="label-md">F5 BIG-IP LTM · DNS · AWAF</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                    <a href="#courses" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:bg-light-primary-container hover:-translate-y-0.5">
+                      <span data-design-text-token="label-lg">Explore AI &amp; F5 Tracks</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBbscfwLTtXEb8pKYtJrCPDSknSRmzyf01jpv8kMVB320QaPNfzdxrNaUFxGznGTCWkmUzAbBUepfFfoPJAThg--oveOUtQW06CiE0WB5ZEEUMBGUyCnxL_1FiIIPJ5Wmrdx5AYA5qgZksUBP5ywLuiu-D2GmNRtgCFTmIVWxM2DjZljGYxQLY8oCh_Ii3eHze4mqCEuRDkvzhTTPuHkLUfIIo70-ujeOHAJFI5AlfJt4RcCUvOHDVZFD8Mc4" alt="Enterprise AI and F5 application delivery architecture" class="w-full h-72 lg:h-96 object-cover rounded-lg border border-light-outline-variant">
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Carousel Controls Bar -->
+            <div class="px-gutter-lg lg:px-12 py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <!-- Slide Pills -->
+              <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Hero slides">
+                <button type="button" data-slide-btn="0" class="slide-dot relative overflow-hidden h-2.5 w-12 rounded-full bg-light-outline-variant transition-colors" aria-label="Slide 1: Welcome to Nettech">
+                  <span class="slide-bar block h-full w-full bg-light-primary slide-progress-active"></span>
+                </button>
+                <button type="button" data-slide-btn="1" class="slide-dot relative overflow-hidden h-2.5 w-8 rounded-full bg-light-outline-variant transition-colors" aria-label="Slide 2: Infrastructure Expert">
+                  <span class="slide-bar block h-full w-full bg-light-primary hidden"></span>
+                </button>
+                <button type="button" data-slide-btn="2" class="slide-dot relative overflow-hidden h-2.5 w-8 rounded-full bg-light-outline-variant transition-colors" aria-label="Slide 3: Enterprise Network Security">
+                  <span class="slide-bar block h-full w-full bg-light-primary hidden"></span>
+                </button>
+                <button type="button" data-slide-btn="3" class="slide-dot relative overflow-hidden h-2.5 w-8 rounded-full bg-light-outline-variant transition-colors" aria-label="Slide 4: Cybersecurity &amp; AI Security">
+                  <span class="slide-bar block h-full w-full bg-light-primary hidden"></span>
+                </button>
+                <button type="button" data-slide-btn="4" class="slide-dot relative overflow-hidden h-2.5 w-8 rounded-full bg-light-outline-variant transition-colors" aria-label="Slide 5: AI, ML &amp; F5 Technologies">
+                  <span class="slide-bar block h-full w-full bg-light-primary hidden"></span>
+                </button>
+              </div>
+
+              <!-- Prev / Next Arrows -->
+              <div class="flex items-center gap-gutter-sm">
+                <span id="slide-counter" class="font-label text-label-md text-light-on-surface-variant tabular-nums mr-gutter-sm" data-design-text-token="label-md">01 / 05</span>
+                <!-- COMPONENT: button-icon -->
+                <button id="prev-slide" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Previous slide" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+                </button>
+                <button id="next-slide" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Next slide" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Metric Strip -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md pt-gutter-lg">
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">workspace_premium</span>
+              </span>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">20+ Years</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">IT Training Heritage</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">terminal</span>
+              </span>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">8 Core Tracks</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Security, Cloud &amp; AI</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">dns</span>
+              </span>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">100% Labs</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Real-World Topologies</p>
+              </div>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">laptop_mac</span>
+              </span>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">3 Formats</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Classroom · Live · Self-Paced</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: About Nettech – A Passion to See You at the Top -->
+      <section id="about" class="py-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end reveal-item">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">About Nettech</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                A Passion to See You at the Top
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Nettech has more than 20 years of experience ensuring that students and IT workers receive hands-on, industry-applicable training—bridging the gap between technical knowledge and actual workplace expertise.
+              </p>
+            </div>
+          </div>
+
+          <!-- 6 Bento Pillars -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">history_edu</span>
+              </span>
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">20+ Years of Experience</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Extensive expertise in professional IT education, mentoring fresh graduates and engineers since 2005.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">engineering</span>
+              </span>
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Expert Trainers</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Learn directly from experienced industry professionals who bring active enterprise architecture insights.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">router</span>
+              </span>
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hands-on Training</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Develop practical troubleshooting skills through real-world labs, firewall configurations, and live scenarios.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">schedule</span>
+              </span>
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Flexible Learning</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Choose between Delhi classroom batches, live interactive online sessions, and self-paced recorded courses.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">badge</span>
+              </span>
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Certification Preparation</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Structured training aligned with globally recognized Cisco, Palo Alto, Fortinet, AWS, and Azure certifications.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 reveal-item">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-variant text-light-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">trending_up</span>
+              </span>
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Career-Oriented Learning</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Build relevant, job-ready engineering skills tailored for evolving enterprise IT and cybersecurity demands.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Explore Our Programs -->
+      <section id="courses" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg reveal-item">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Explore Our Programs</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                Transform Your Skills into Career Opportunities
+              </h2>
+            </div>
+
+            <!-- Interactive Filter Tabs (3 Tabs) -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="shrink-0">
+              <div role="tablist" aria-label="Filter training programs" class="inline-flex flex-wrap items-center gap-gutter-xs p-1.5 rounded-full bg-light-surface-container border border-light-outline-variant">
+                <button role="tab" aria-selected="true" data-filter="all" class="course-tab px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">All Programs (8)</span>
+                </button>
+                <button role="tab" aria-selected="false" data-filter="security" class="course-tab px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Network Security</span>
+                </button>
+                <button role="tab" aria-selected="false" data-filter="cloud" class="course-tab px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Cloud &amp; Infra</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 Program Cards Grid -->
+          <div id="courses-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+            <!-- 1. F5 BIG-IP -->
+            <article data-category="security" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">LTM · DNS · AWAF</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">balance</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">F5 BIG-IP Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Advanced application delivery, load balancing, DNS global traffic management, and web application firewall mastery.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">4 Modules</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 2. Palo Alto -->
+            <article data-category="security" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">NGFW · Security</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">local_fire_department</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Palo Alto Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Build next-generation firewall configuration, management, threat prevention, and enterprise troubleshooting skills.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Core &amp; Advanced</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 3. Check Point -->
+            <article data-category="security" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">CCSA R81.20</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">verified_user</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Check Point Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Advanced firewall setup, security policy administration, and enterprise cybersecurity management on R81.20.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Certification Prep</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 4. Fortinet -->
+            <article data-category="security" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">FortiGate NSE4</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">shield</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Fortinet Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Become a Fortinet Firewall Master with threat prevention, VPN architecture, SD-WAN, and secure networking.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">NSE4 Aligned</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 5. Cisco -->
+            <article data-category="cloud" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">CCNA · CCNP · CCIE</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">hub</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cisco Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Develop practical networking, routing, switching, automation, SD-WAN, and enterprise security skills.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Beginner to Expert</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 6. AWS Cloud -->
+            <article data-category="cloud" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Solutions Architect</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">cloud_done</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">AWS Cloud Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Grow the skills to design, deploy, and operate scalable, secure, and reliable AWS cloud infrastructures.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Associate Track</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 7. Azure Cloud -->
+            <article data-category="cloud" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">AZ-104 · AZ-500</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">cloud_sync</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Azure Cloud Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Master administration, deployment, identity governance, and cloud security for Microsoft Azure infrastructure.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Admin &amp; Security</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 8. IT Infrastructure -->
+            <article data-category="cloud" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Enterprise Systems</span>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">storage</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">IT Infrastructure Training</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Train hands-on skills in enterprise IT systems, server administration, virtualization, and infrastructure operations.</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Job-Ready Track</span>
+                <a href="#contact" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Get Syllabus</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Career Pathways -->
+      <section id="career-pathways" class="py-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm reveal-item">
+            <span class="font-label text-label-md text-light-secondary uppercase">Find Your Direction</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+              Build skills for the IT path that fits you
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Explore focused learning routes across infrastructure, security, and cloud. Start with the fundamentals, then deepen your expertise through practical labs and certification-aligned study.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md reveal-stagger">
+            <article class="reveal-item group p-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary hover:shadow-lg transition-all duration-surface-enter">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-surface-variant text-light-primary group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">lan</span>
+              </span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-surface">Network Engineering</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant">Build foundations in routing, switching, network design, and enterprise connectivity.</p>
+              <a href="#courses" class="mt-gutter-md inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                Explore Cisco tracks <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+            <article class="reveal-item group p-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary hover:shadow-lg transition-all duration-surface-enter">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-surface-variant text-light-primary group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shield_lock</span>
+              </span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-surface">Cybersecurity</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant">Study firewall operations, threat prevention, security policy, and defensive practices.</p>
+              <a href="#courses" class="mt-gutter-md inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                Explore security tracks <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+            <article class="reveal-item group p-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary hover:shadow-lg transition-all duration-surface-enter">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-surface-variant text-light-primary group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cloud</span>
+              </span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-surface">Cloud &amp; Infrastructure</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant">Learn cloud administration, deployment, virtualization, and reliable infrastructure operations.</p>
+              <a href="#courses" class="mt-gutter-md inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                Explore cloud tracks <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+            <article class="reveal-item group p-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary hover:shadow-lg transition-all duration-surface-enter">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-light-surface-variant text-light-primary group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">neurology</span>
+              </span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-surface">AI &amp; Application Delivery</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant">Explore applied AI concepts and the systems that deliver secure, available applications.</p>
+              <a href="#courses" class="mt-gutter-md inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">
+                Explore specialist tracks <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Course selection and certification requirements vary by learner goals. Talk with an advisor to find a suitable starting point.</p>
+        </div>
+      </section>
+
+      <!-- Section 4 & 5: What Makes Nettech Stand Out & Delhi's Premier IT Training Institute -->
+      <section id="institute" class="py-section">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Visual + Delhi Premier Institute -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg reveal-item">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBawKLAcMO_4dOdeLxl-1RJENrY3iK3LnqdqYMvLy-dAPdnciIxSZ17yxZavY4SLe8LDF3cESg9eeaarbEcW5li6vjqwCuztiD6Y7DC1qk3hEdAUdnLebiD-g-uYTlsyHSMVEcKCJpgATR_qkVer8_ovWq27oooVRSmBGA_t5OuWVRFv01A48mHHN7cogD3LMcmyuq6fgUD3ypfbCLNlc1MR-yUSdsMVdmCc6EqomflFa-ypjwatbwG3WU" alt="Students practicing on enterprise routers and switches in Nettech Delhi lab" class="w-full h-80 object-cover rounded-xl border border-light-outline-variant shadow-sm">
+            <div class="p-gutter-lg rounded-lg bg-light-primary text-light-on-primary flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md text-light-on-primary-container uppercase" data-design-text-token="label-md">Delhi’s Premier IT Training Institute</span>
+              <h3 class="font-headline text-headline-md text-light-on-primary text-balance" data-design-text-token="headline-md">
+                Learning by Doing—Built for Real IT Careers
+              </h3>
+              <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">
+                At Nettech, our vision goes beyond textbook concepts. We emphasize real-life lab topologies, hands-on demonstrations, and mentorship from qualified trainers across Networking, Cybersecurity, and Cloud Computing.
+              </p>
+
+              <!-- Interactive Learning Mode Switcher -->
+              <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="pt-gutter-sm">
+                <div role="tablist" aria-label="Learning delivery modes" class="flex flex-wrap gap-gutter-xs">
+                  <button role="tab" aria-selected="true" data-mode="classroom" class="mode-tab inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-on-primary text-light-primary font-label text-label-md transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+                    <span data-design-text-token="label-md">Classroom</span>
+                  </button>
+                  <button role="tab" aria-selected="false" data-mode="online" class="mode-tab inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+                    <span data-design-text-token="label-md">Live Online</span>
+                  </button>
+                  <button role="tab" aria-selected="false" data-mode="self" class="mode-tab inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                    <span data-design-text-token="label-md">Self-Paced</span>
+                  </button>
+                </div>
+                <p id="mode-description" class="font-body text-body-sm text-light-on-primary pt-gutter-md" data-design-text-token="body-sm">
+                  In-person Delhi lab sessions with physical racks, peer collaboration, and direct trainer guidance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: What Makes Nettech Stand Out? (7 Pillars) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg reveal-item">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Why Nettech</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                What Makes Nettech Stand Out?
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 gap-gutter-md">
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-headline-md mt-0.5" aria-hidden="true">check_circle</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">20+ Years of Experience</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">More than two decades helping university students and IT professionals build technical mastery and advance their careers.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-headline-md mt-0.5" aria-hidden="true">check_circle</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Industry-Relevant Courses</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Curricula aligned with current enterprise standards including Cisco CCNA, Palo Alto, Fortinet, and Cloud platforms.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-headline-md mt-0.5" aria-hidden="true">check_circle</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Practical Industry Trainers</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sessions led by practitioners who break down complex protocols into clear, actionable engineering habits.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-headline-md mt-0.5" aria-hidden="true">check_circle</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Hands-On Learning &amp; Real-World Labs</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">We go beyond textbooks—practical assignments and real-world lab scenarios build confidence to solve production issues.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-headline-md mt-0.5" aria-hidden="true">check_circle</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Flexible Learning, Certification &amp; Career Focus</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Classroom, live online, and self-paced formats designed to prepare you for global certifications and workplace readiness.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: A Practical Learning Journey -->
+      <section id="learning-journey" class="py-section bg-light-primary text-light-on-primary overflow-hidden">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm reveal-item">
+            <span class="font-label text-label-md text-light-on-primary-container uppercase">From First Class to Real-World Practice</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-primary text-balance">A practical learning journey, step by step</h2>
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty">A clear path helps you connect concepts to skills you can continue building beyond the classroom.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md reveal-stagger">
+            <article class="journey-step reveal-item relative p-gutter-lg rounded-xl bg-light-primary-container border border-light-on-primary/15">
+              <span class="journey-step-icon inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-on-primary text-light-primary font-headline text-title-lg">01</span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-primary">Choose your direction</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-primary-container">Discuss your experience and goals, then select a suitable course and learning format.</p>
+            </article>
+            <article class="journey-step reveal-item relative p-gutter-lg rounded-xl bg-light-primary-container border border-light-on-primary/15">
+              <span class="journey-step-icon inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-on-primary text-light-primary font-headline text-title-lg">02</span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-primary">Learn with an instructor</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-primary-container">Work through structured concepts with guidance from experienced trainers.</p>
+            </article>
+            <article class="journey-step reveal-item relative p-gutter-lg rounded-xl bg-light-primary-container border border-light-on-primary/15">
+              <span class="journey-step-icon inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-on-primary text-light-primary font-headline text-title-lg">03</span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-primary">Practice in the lab</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-primary-container">Apply what you learn through guided exercises, configurations, and troubleshooting scenarios.</p>
+            </article>
+            <article class="journey-step reveal-item relative p-gutter-lg rounded-xl bg-light-primary-container border border-light-on-primary/15">
+              <span class="journey-step-icon inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-on-primary text-light-primary font-headline text-title-lg">04</span>
+              <h3 class="mt-gutter-md font-title text-title-lg text-light-on-primary">Plan your next step</h3>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-primary-container">Review your progress and map further learning or certification preparation to your goals.</p>
+            </article>
+          </div>
+          <div class="reveal-item flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md p-gutter-lg rounded-xl border border-light-on-primary/20 bg-light-primary-container">
+            <p class="font-body text-body-md text-light-on-primary">Not sure where to begin? Our course advisors can help you compare programs and formats.</p>
+            <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-on-primary text-light-primary font-label text-label-lg hover:-translate-y-0.5 transition-transform shrink-0">
+              Talk to an advisor <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Student Success Stories (Reviews) -->
+      <section id="reviews" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm reveal-item">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Student Success Stories</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              From Classroom Learning to Career Growth
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Review 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm reveal-item">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                  “The hands-on Cisco CCNA and Palo Alto firewall labs gave me the confidence to troubleshoot real enterprise topologies. I cleared my interviews within three weeks of completing the batch.”
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn-hz1NlhsUzft73tamd70GFrW8Aps4n8nhFmhDnZKCR1s2iRBJ6l-XZxsII4CAhgBC83vcYDzjv43apg5Hyq3DfNARYzTHAR9FHn8ay4_SLi7ymBdjLxL5Op35mwLqW_pSpzyMsB4txpc7-QYT_6LZ-_zNY2B7qNXvEsvmafKZv_960oPLn976X_e53MvFYbFfBAZcfzLi-OxuyvRyPT5xyeI2PHls0PFjeysApMWzRdR3eU-Sw" alt="Arjun Mehta portrait" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Arjun Mehta</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Network Security Engineer · CCNA &amp; Palo Alto</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Review 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm reveal-item">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                  “As a final-year university student, I joined Nettech’s live online AWS &amp; Azure track. The trainers explained cloud architecture from scratch and guided me through AZ-104 lab scenarios.”
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZyCkjGM2Oari_VWatfTc8tW66NWFCoiE6eTI31bLFFCz5LlDL-b4Md6fnZivckWED0NrqMesV-pRLxvPzGwJ5WKZzSLe-7YE1j8iAsNcDPqTZGZVafalB98ARB9YZmyMwImXUuwXWSsXKIjAGFIawIG744iN5mIUHn3DX__qdZZ3utkPgHzPtOFWBVbOdZlLtFyWgYnvYwqmD7ER8nOXNFcNr8avWo57gvdyLtvdciT6zFAa38A" alt="Priya Nair portrait" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Priya Nair</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cloud Infrastructure Associate · AWS &amp; Azure</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Review 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm reveal-item">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                  “F5 BIG-IP LTM and Fortinet NSE4 training at Nettech’s Delhi center helped me transition from desktop support to an enterprise application delivery and security role.”
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOvyssB-6pRGYOxjAzrKmgJZNk4GG0nrp0JqmQOQzLQqTaDh7Vs8lD33k5s6N8OdqGwiLpOUHMAKvnpXRDEkNHOu9QmtfXxCAFpSttKlk1eWSpd4CYN7kH3kRxUxz9c14z-eZWpTmmXXggqX2NHP2W7BT2JwVMxfJuvtvz_8V7kztqjVyMHkN0Ed6f8nwgbYnz4ONY6_wNUdHzrPd0Ah9uaL3df1rSb5Ktw-tRxH_KySPtn65G6Q" alt="Rohan Verma portrait" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Rohan Verma</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Application Delivery Engineer · F5 &amp; Fortinet</p>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Frequently Asked Questions (FAQs) -->
+      <section id="faqs" class="py-section">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Sticky Sidebar: Heading + Category Filters + Advisor Card -->
+          <div class="lg:col-span-5 lg:sticky lg:top-28 flex flex-col gap-gutter-lg reveal-item">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Frequently Asked Questions</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                Everything You Need to Know
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Quick answers on Nettech’s Delhi classroom batches, live online labs, certifications, and eligibility.
+              </p>
+            </div>
+
+            <!-- FAQ Category Filter Pills -->
+            <div role="tablist" aria-label="Filter FAQs by topic" class="flex flex-wrap gap-gutter-xs">
+              <button type="button" role="tab" aria-selected="true" data-faq-filter="all" class="faq-tab px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">All (5)</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-filter="courses" class="faq-tab px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Courses &amp; Labs</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-filter="admissions" class="faq-tab px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Admissions &amp; Fees</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-filter="online" class="faq-tab px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Online &amp; Career</span>
+              </button>
+            </div>
+
+            <!-- Glassmorphic Advisor Card -->
+            <div class="p-gutter-lg rounded-xl bg-light-surface-container-low/80 backdrop-blur-md border border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+                </span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Still have a question?</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Speak directly with a Delhi lab counselor</p>
+                </div>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg text-light-primary hover:bg-light-surface-container transition-colors">
+                <span data-design-text-token="label-lg">Ask an Advisor</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Polished Accordion List (5 Key FAQs) -->
+          <div class="lg:col-span-7">
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+
+              <details data-faq-cat="admissions" name="faq-group" open class="faq-item group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-primary open:border-light-primary open:shadow-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                  <span data-design-text-token="title-md">Why choose Nettech for IT training in Delhi?</span>
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary shrink-0 transition-transform duration-surface-enter group-open:rotate-180 group-open:bg-light-primary group-open:text-light-on-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">expand_more</span>
+                  </span>
+                </summary>
+                <div class="pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Nettech provides experienced trainers, practical lab sessions, industry-focused course content, and flexible learning options to help students develop professional IT skills.</p>
+                </div>
+              </details>
+
+              <details data-faq-cat="admissions" name="faq-group" class="faq-item group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-primary open:border-light-primary open:shadow-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                  <span data-design-text-token="title-md">Is CCNA training suitable for beginners?</span>
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary shrink-0 transition-transform duration-surface-enter group-open:rotate-180 group-open:bg-light-primary group-open:text-light-on-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">expand_more</span>
+                  </span>
+                </summary>
+                <div class="pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Yes, CCNA training is suitable for beginners who want to build a strong foundation in networking and start their IT careers.</p>
+                </div>
+              </details>
+
+              <details data-faq-cat="online" name="faq-group" class="faq-item group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-primary open:border-light-primary open:shadow-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                  <span data-design-text-token="title-md">Does Nettech offer online IT training courses?</span>
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary shrink-0 transition-transform duration-surface-enter group-open:rotate-180 group-open:bg-light-primary group-open:text-light-on-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">expand_more</span>
+                  </span>
+                </summary>
+                <div class="pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Yes, Nettech provides live online training, classroom training, and pre-recorded self-paced courses to meet different learning requirements.</p>
+                </div>
+              </details>
+
+              <details data-faq-cat="courses" name="faq-group" class="faq-item group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-primary open:border-light-primary open:shadow-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                  <span data-design-text-token="title-md">Does Nettech offer cybersecurity and cloud training?</span>
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary shrink-0 transition-transform duration-surface-enter group-open:rotate-180 group-open:bg-light-primary group-open:text-light-on-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">expand_more</span>
+                  </span>
+                </summary>
+                <div class="pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Yes, Nettech provides cybersecurity training covering Palo Alto, Fortinet, and Check Point, alongside AWS and Microsoft Azure cloud computing courses.</p>
+                </div>
+              </details>
+
+              <details data-faq-cat="admissions" name="faq-group" class="faq-item group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md transition-colors duration-state-change hover:border-light-primary open:border-light-primary open:shadow-sm">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                  <span data-design-text-token="title-md">What are the fees for IT training courses in Delhi?</span>
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary shrink-0 transition-transform duration-surface-enter group-open:rotate-180 group-open:bg-light-primary group-open:text-light-on-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">expand_more</span>
+                  </span>
+                </summary>
+                <div class="pt-gutter-md mt-gutter-md border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Training fees at Nettech vary depending on the selected course, certification level, and learning format. Contact our team for detailed information.</p>
+                </div>
+              </details>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Get In Touch -->
+      <section id="contact" class="py-section bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md reveal-item">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Get In Touch</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Start Your IT &amp; Cybersecurity Journey with Nettech
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Speak with a senior course advisor for batch schedules, fee details, or a free live lab demo in Delhi or online.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">location_on</span>
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Delhi Center</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Classroom &amp; Lab Campus</p>
+                </div>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">public</span>
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Live Online</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Global Interactive Batches</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 reveal-item">
+            <form id="inquiry-form" class="p-gutter-lg lg:p-gutter-xl rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant shadow-md flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request a Free Demo &amp; Syllabus</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Get batch timings, fee structure, and lab access details</p>
+                </div>
+                <span class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-md" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+                  <span>Fast Response</span>
+                </span>
+              </div>
+
+              <!-- Preferred Learning Mode Pills -->
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Preferred Format</span>
+                <div class="grid grid-cols-3 gap-gutter-xs">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="learning_mode" value="classroom" checked class="peer sr-only">
+                    <span class="flex items-center justify-center gap-1 py-2 px-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant peer-checked:bg-light-primary peer-checked:text-light-on-primary peer-checked:border-light-primary font-label text-label-md transition-colors" data-design-text-token="label-md">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+                      <span>Delhi Lab</span>
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="learning_mode" value="online" class="peer sr-only">
+                    <span class="flex items-center justify-center gap-1 py-2 px-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant peer-checked:bg-light-primary peer-checked:text-light-on-primary peer-checked:border-light-primary font-label text-label-md transition-colors" data-design-text-token="label-md">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+                      <span>Live Online</span>
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="learning_mode" value="self" class="peer sr-only">
+                    <span class="flex items-center justify-center gap-1 py-2 px-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant peer-checked:bg-light-primary peer-checked:text-light-on-primary peer-checked:border-light-primary font-label text-label-md transition-colors" data-design-text-token="label-md">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                      <span>Self-Paced</span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Full Name</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">person</span>
+                    <input type="text" required placeholder="e.g. Aarav Sharma" class="w-full pl-10 pr-3 py-2.5 rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  </div>
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone or Email</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">call</span>
+                    <input type="text" required placeholder="+91 98XXX XXXXX" class="w-full pl-10 pr-3 py-2.5 rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  </div>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Select Program</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">terminal</span>
+                  <select class="w-full pl-10 pr-8 py-2.5 rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                    <option>Cisco CCNA / CCNP / CCIE</option>
+                    <option>Palo Alto Firewall Training</option>
+                    <option>F5 BIG-IP (LTM · DNS · AWAF)</option>
+                    <option>Check Point CCSA R81.20</option>
+                    <option>Fortinet FortiGate (NSE4)</option>
+                    <option>AWS Cloud Solutions Architect</option>
+                    <option>Microsoft Azure (AZ-104 / AZ-500)</option>
+                    <option>Enterprise IT Infrastructure</option>
+                  </select>
+                </div>
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:bg-light-primary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Request Free Demo &amp; Callback</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+              <p id="form-feedback" class="hidden font-body text-body-sm text-success" data-design-text-token="body-sm">
+                Thank you! A Nettech advisor will reach out with batch details and syllabus shortly.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Modern Architectural Footer -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+
+        <!-- Glassmorphic Quick-Action Banner inside Footer -->
+        <div class="reveal-item p-gutter-lg lg:p-gutter-xl rounded-xl bg-gradient-to-r from-dark-surface-container/80 via-dark-surface-container to-dark-surface-container-high/80 backdrop-blur-md border border-dark-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-dark-secondary uppercase" data-design-text-token="label-md">20+ Years of IT Training Excellence</span>
+            <h3 class="font-headline text-headline-md text-dark-on-surface text-balance" data-design-text-token="headline-md">Ready to Master Enterprise Networking, Cloud &amp; Security?</h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+              <span data-design-text-token="label-lg">Book Free Demo</span>
+            </a>
+            <a href="#courses" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container-highest transition-colors">
+              <span data-design-text-token="label-lg">View All Programs</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4-Column Footer Links -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl reveal-stagger">
+          <div class="md:col-span-1 flex flex-col gap-gutter-sm reveal-item">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-primary text-dark-on-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+              </span>
+              <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Nettech</span>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Delhi’s premier IT training institute for Networking, Cybersecurity, Cloud Computing, and AI—delivering hands-on classroom and live online labs.
+            </p>
+          </div>
+          <div class="flex flex-col gap-gutter-xs reveal-item">
+            <h4 class="font-label text-label-lg text-dark-on-surface mb-1" data-design-text-token="label-lg">Navigation</h4>
+            <a href="#home" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Home</a>
+            <a href="#about" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">About Us</a>
+            <a href="#courses" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Courses</a>
+            <a href="#career-pathways" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Career Pathways</a>
+            <a href="#learning-journey" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Learning Journey</a>
+            <a href="#contact" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Contact Us</a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs reveal-item">
+            <h4 class="font-label text-label-lg text-dark-on-surface mb-1" data-design-text-token="label-lg">Explore More</h4>
+            <a href="#reviews" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Reviews</a>
+            <a href="#institute" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Gallery</a>
+            <a href="#contact" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Career</a>
+            <a href="#faqs" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">FAQs</a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs reveal-item">
+            <h4 class="font-label text-label-lg text-dark-on-surface mb-1" data-design-text-token="label-lg">Top Programs</h4>
+            <a href="#courses" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Cisco CCNA · CCNP · CCIE</a>
+            <a href="#courses" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Palo Alto &amp; Fortinet NSE4</a>
+            <a href="#courses" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">F5 BIG-IP LTM · DNS · AWAF</a>
+            <a href="#courses" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">AWS &amp; Azure Cloud</a>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+            © 2026 Nettech IT Training Institute, Delhi. All rights reserved.
+          </p>
+          <div class="flex items-center gap-gutter-md">
+            <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">Classroom · Live Online · Self-Paced</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      // 1. 5-Slide Hero Carousel
+      const slides = Array.from(document.querySelectorAll('.hero-slide'));
+      const dots = Array.from(document.querySelectorAll('.slide-dot'));
+      const counter = document.getElementById('slide-counter');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let current = 0;
+      let timer = null;
+
+      function goToSlide(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach((s, i) => {
+          if (i === current) {
+            s.classList.remove('hidden');
+            requestAnimationFrame(() => s.classList.remove('opacity-0'));
+          } else {
+            s.classList.add('hidden', 'opacity-0');
+          }
+        });
+
+        dots.forEach((d, i) => {
+          const bar = d.querySelector('.slide-bar');
+          if (i === current) {
+            d.classList.add('w-12');
+            d.classList.remove('w-8');
+            bar.classList.remove('hidden', 'slide-progress-active');
+            void bar.offsetWidth;
+            bar.classList.add('slide-progress-active');
+          } else {
+            d.classList.remove('w-12');
+            d.classList.add('w-8');
+            bar.classList.add('hidden');
+            bar.classList.remove('slide-progress-active');
+          }
+        });
+
+        if (counter) {
+          counter.textContent = '0' + (current + 1) + ' / 0' + slides.length;
+        }
+      }
+
+      function startAuto() {
+        clearInterval(timer);
+        if (prefersReducedMotion.matches || document.hidden || hero?.matches(':hover') || hero?.contains(document.activeElement)) return;
+        timer = setInterval(() => goToSlide(current + 1), 6000);
+      }
+
+      const hero = document.getElementById('hero-slides');
+      hero?.addEventListener('mouseenter', () => clearInterval(timer));
+      hero?.addEventListener('mouseleave', startAuto);
+      hero?.addEventListener('focusin', () => clearInterval(timer));
+      hero?.addEventListener('focusout', startAuto);
+      document.addEventListener('visibilitychange', startAuto);
+      prefersReducedMotion.addEventListener?.('change', startAuto);
+      document.getElementById('prev-slide')?.addEventListener('click', () => {
+        goToSlide(current - 1);
+        startAuto();
+      });
+      document.getElementById('next-slide')?.addEventListener('click', () => {
+        goToSlide(current + 1);
+        startAuto();
+      });
+      dots.forEach((d) => {
+        d.addEventListener('click', () => {
+          goToSlide(Number(d.dataset.slideBtn));
+          startAuto();
+        });
+      });
+      startAuto();
+
+      // Mobile navigation and lightweight scroll feedback
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileNavigation = document.getElementById('mobile-navigation');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      function setMobileMenu(open) {
+        mobileNavigation?.classList.toggle('hidden', !open);
+        menuToggle?.setAttribute('aria-expanded', String(open));
+        menuToggle?.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+        if (menuIcon) menuIcon.textContent = open ? 'close' : 'menu';
+      }
+      menuToggle?.addEventListener('click', () => {
+        setMobileMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+      });
+      mobileNavigation?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') setMobileMenu(false);
+      });
+      const siteHeader = document.getElementById('site-header');
+      const scrollProgress = document.getElementById('scroll-progress');
+      function updateScrollFeedback() {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+        scrollProgress?.style.setProperty('transform', `scaleX(${progress})`);
+        siteHeader?.classList.toggle('is-scrolled', window.scrollY > 12);
+      }
+      window.addEventListener('scroll', updateScrollFeedback, { passive: true });
+      window.addEventListener('resize', updateScrollFeedback);
+      updateScrollFeedback();
+
+      // 2. Course Category Filter Tabs
+      const courseTabs = Array.from(document.querySelectorAll('.course-tab'));
+      const courseCards = Array.from(document.querySelectorAll('.course-card'));
+
+      courseTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.dataset.filter;
+          courseTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.classList.toggle('bg-light-primary', active);
+            t.classList.toggle('text-light-on-primary', active);
+            t.classList.toggle('text-light-on-surface-variant', !active);
+          });
+
+          courseCards.forEach((card) => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      // 3. Learning Mode Switcher
+      const modeDescriptions = {
+        classroom: 'In-person Delhi lab sessions with physical racks, peer collaboration, and direct trainer guidance.',
+        online: 'Live instructor-led interactive batches with remote lab access and real-time Q&A from anywhere.',
+        self: 'Pre-recorded structured video modules and lab workbooks so you can upskill on your own schedule.'
+      };
+      const modeTabs = Array.from(document.querySelectorAll('.mode-tab'));
+      const modeText = document.getElementById('mode-description');
+
+      modeTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const mode = tab.dataset.mode;
+          modeTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.classList.toggle('bg-light-on-primary', active);
+            t.classList.toggle('text-light-primary', active);
+            t.classList.toggle('bg-light-primary-container', !active);
+            t.classList.toggle('text-light-on-primary', !active);
+          });
+          if (modeText && modeDescriptions[mode]) {
+            modeText.textContent = modeDescriptions[mode];
+          }
+        });
+      });
+
+      // 4. Scroll Reveal Animations
+      document.querySelectorAll('main section article, main section .faq-item').forEach((item) => item.classList.add('reveal-item'));
+      const reveals = Array.from(document.querySelectorAll('.reveal-item'));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // 5. FAQ Category Filter Tabs
+      const faqTabs = Array.from(document.querySelectorAll('.faq-tab'));
+      const faqItems = Array.from(document.querySelectorAll('.faq-item'));
+
+      faqTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.dataset.faqFilter;
+          faqTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.classList.toggle('bg-light-primary', active);
+            t.classList.toggle('text-light-on-primary', active);
+            t.classList.toggle('bg-light-surface-container', !active);
+            t.classList.toggle('border', !active);
+            t.classList.toggle('border-light-outline-variant', !active);
+            t.classList.toggle('text-light-on-surface-variant', !active);
+          });
+
+          faqItems.forEach((item) => {
+            const match = filter === 'all' || item.dataset.faqCat === filter;
+            item.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      // 6. Demo Form Submit
+      document.getElementById('inquiry-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('form-feedback')?.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+  <!-- Floating Side Settings Trigger -->
+  <button id="theme-toggle-btn" type="button" aria-label="Open theme color settings" class="fixed right-0 top-1/2 -translate-y-1/2 z-50 inline-flex items-center gap-gutter-xs pl-3 pr-3.5 py-3 rounded-l-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-r-0 border-light-outline-variant shadow-lg text-light-primary hover:pr-5 transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+    <span class="material-symbols-outlined text-headline-md animate-spin-slow" aria-hidden="true">settings</span>
+  </button>
+
+  <!-- Glassmorphic Side Settings Drawer (6 Color Themes) -->
+  <aside id="theme-drawer" aria-label="Color theme settings" class="fixed right-4 top-1/2 -translate-y-1/2 z-50 w-72 p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-lg border border-light-outline-variant shadow-xl translate-x-full opacity-0 pointer-events-none transition-all duration-surface-enter ease-surface-enter flex flex-col gap-gutter-md">
+    <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">palette</span>
+        <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Theme Studio</h3>
+      </div>
+      <button id="theme-close-btn" type="button" aria-label="Close theme settings" class="inline-flex items-center justify-center w-8 h-8 rounded-full hover:bg-light-surface-container-low text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+      Switch Nettech’s live accent &amp; surface palette:
+    </p>
+
+    <div class="grid grid-cols-2 gap-gutter-xs">
+      <button type="button" data-theme-pick="forest" aria-pressed="true" class="theme-swatch flex items-center gap-gutter-xs p-2 rounded border border-light-outline-variant bg-light-surface-container-low ring-2 ring-light-on-surface text-left transition-colors">
+        <span class="w-4 h-4 rounded-full shrink-0" style="background-color: #003B1B;"></span>
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Forest</span>
+      </button>
+      <button type="button" data-theme-pick="cobalt" aria-pressed="false" class="theme-swatch flex items-center gap-gutter-xs p-2 rounded border border-light-outline-variant hover:bg-light-surface-container-low text-left transition-colors">
+        <span class="w-4 h-4 rounded-full shrink-0" style="background-color: #0B4F8C;"></span>
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Cobalt</span>
+      </button>
+      <button type="button" data-theme-pick="indigo" aria-pressed="false" class="theme-swatch flex items-center gap-gutter-xs p-2 rounded border border-light-outline-variant hover:bg-light-surface-container-low text-left transition-colors">
+        <span class="w-4 h-4 rounded-full shrink-0" style="background-color: #3730A3;"></span>
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Indigo</span>
+      </button>
+      <button type="button" data-theme-pick="crimson" aria-pressed="false" class="theme-swatch flex items-center gap-gutter-xs p-2 rounded border border-light-outline-variant hover:bg-light-surface-container-low text-left transition-colors">
+        <span class="w-4 h-4 rounded-full shrink-0" style="background-color: #991B1B;"></span>
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Crimson</span>
+      </button>
+      <button type="button" data-theme-pick="teal" aria-pressed="false" class="theme-swatch flex items-center gap-gutter-xs p-2 rounded border border-light-outline-variant hover:bg-light-surface-container-low text-left transition-colors">
+        <span class="w-4 h-4 rounded-full shrink-0" style="background-color: #115E59;"></span>
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Teal</span>
+      </button>
+      <button type="button" data-theme-pick="obsidian" aria-pressed="false" class="theme-swatch flex items-center gap-gutter-xs p-2 rounded border border-light-outline-variant hover:bg-light-surface-container-low text-left transition-colors">
+        <span class="w-4 h-4 rounded-full shrink-0" style="background-color: #1E293B;"></span>
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Obsidian</span>
+      </button>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      // 7. Side Settings 6-Color Theme Drawer
+      const themes = {
+        forest: null,
+        cobalt: { primary: '#0B4F8C', container: '#083B69', tint: '#E0F2FE', secondary: '#0D9488', surface: '#F5F9FC', darkAccent: '#7DD3FC' },
+        indigo: { primary: '#3730A3', container: '#312E81', tint: '#EEF2FF', secondary: '#E11D48', surface: '#F7F7FC', darkAccent: '#A5B4FC' },
+        crimson: { primary: '#991B1B', container: '#7F1D1D', tint: '#FEE2E2', secondary: '#B45309', surface: '#FCF7F7', darkAccent: '#FCA5A5' },
+        teal: { primary: '#115E59', container: '#134E4A', tint: '#CCFBF1', secondary: '#0369A1', surface: '#F4FAF9', darkAccent: '#5EEAD4' },
+        obsidian: { primary: '#1E293B', container: '#0F172A', tint: '#E2E8F0', secondary: '#D97706', surface: '#F8FAFC', darkAccent: '#CBD5E1' }
+      };
+
+      const themeDrawer = document.getElementById('theme-drawer');
+      const themeToggleBtn = document.getElementById('theme-toggle-btn');
+      const themeCloseBtn = document.getElementById('theme-close-btn');
+      const themeSwatches = Array.from(document.querySelectorAll('.theme-swatch'));
+
+      function applyTheme(themeName) {
+        document.documentElement.setAttribute('data-theme', themeName);
+        let styleEl = document.getElementById('dynamic-theme-style');
+        if (!styleEl) {
+          styleEl = document.createElement('style');
+          styleEl.id = 'dynamic-theme-style';
+          document.head.appendChild(styleEl);
+        }
+        const cfg = themes[themeName];
+        if (!cfg) {
+          styleEl.textContent = '';
+        } else {
+          styleEl.textContent = `
+            body, .bg-light-surface { background-color: ${cfg.surface} !important; }
+            .bg-light-primary { background-color: ${cfg.primary} !important; }
+            .hover\\:bg-light-primary-container:hover, .bg-light-primary-container { background-color: ${cfg.container} !important; }
+            .text-light-primary { color: ${cfg.primary} !important; }
+            .border-light-primary, .hover\\:border-light-primary:hover, .open\\:border-light-primary[open] { border-color: ${cfg.primary} !important; }
+            .bg-light-surface-variant { background-color: ${cfg.tint} !important; }
+            .text-light-secondary { color: ${cfg.secondary} !important; }
+            .bg-dark-primary { background-color: ${cfg.darkAccent} !important; }
+            .text-dark-primary { color: ${cfg.darkAccent} !important; }
+            .peer:checked ~ .peer-checked\\:bg-light-primary { background-color: ${cfg.primary} !important; border-color: ${cfg.primary} !important; }
+            .group[open] .group-open\\:bg-light-primary { background-color: ${cfg.primary} !important; }
+          `;
+        }
+
+        themeSwatches.forEach((btn) => {
+          const active = btn.dataset.themePick === themeName;
+          btn.setAttribute('aria-pressed', String(active));
+          btn.classList.toggle('ring-2', active);
+          btn.classList.toggle('ring-light-on-surface', active);
+          btn.classList.toggle('bg-light-surface-container-low', active);
+        });
+        try {
+          localStorage.setItem('nettech_theme', themeName);
+        } catch (err) {}
+      }
+
+      try {
+        const saved = localStorage.getItem('nettech_theme');
+        if (saved && themes.hasOwnProperty(saved)) applyTheme(saved);
+      } catch (err) {}
+
+      themeToggleBtn?.addEventListener('click', () => {
+        const isClosed = themeDrawer.classList.contains('translate-x-full');
+        themeDrawer.classList.toggle('translate-x-full', !isClosed);
+        themeDrawer.classList.toggle('opacity-0', !isClosed);
+        themeDrawer.classList.toggle('pointer-events-none', !isClosed);
+      });
+
+      themeCloseBtn?.addEventListener('click', () => {
+        themeDrawer.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
+      });
+
+      themeSwatches.forEach((btn) => {
+        btn.addEventListener('click', () => applyTheme(btn.dataset.themePick));
+      });
+    })();
+  </script>
+
+
+</body></html>
